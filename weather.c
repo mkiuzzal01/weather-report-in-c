@@ -15,5 +15,7 @@ int main()
 
     printf("Enter Your Period Like:(a month, two months, 3 months): ");
     scanf("%d", &period);
+    printf("The Temperature readings of %d Days View Here:\n", period);
+
     return 0;
 }
