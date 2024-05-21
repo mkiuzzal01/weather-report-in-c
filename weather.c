@@ -17,5 +17,11 @@ int main()
     scanf("%d", &period);
     printf("The Temperature readings of %d Days View Here:\n", period);
 
+    // Check user input is valid, Here this condition
+    if (period <= 0 || period > maxPeriod)
+    {
+        printf("Invalid! Please enter a specific value.\n");
+        return 1;
+    }
     return 0;
 }
