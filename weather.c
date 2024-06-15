@@ -25,3 +25,15 @@ int main()
     }
     return 0;
 }
+
+void averageTemperature(int period, float regularTemperature[])
+{
+
+    float sum = 0.0;
+
+    for (int day = 0; day < period; ++day)
+    {
+        sum += regularTemperature[day];
+    }
+
+}
