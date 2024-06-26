@@ -36,4 +36,7 @@ void averageTemperature(int period, float regularTemperature[])
         sum += regularTemperature[day];
     }
 
+    float averageValue = sum / period;
+    printf("Average Temperature: %.2f C\n", averageValue);
 }
+
