@@ -23,6 +23,9 @@ int main()
         printf("Invalid! Please enter a specific value.\n");
         return 1;
     }
+
+    // Call There are Function
+    averageTemperature(period, regularTemperature);
     return 0;
 }
 
