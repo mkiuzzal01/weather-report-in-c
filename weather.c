@@ -43,3 +43,14 @@ void averageTemperature(int period, float regularTemperature[])
     printf("Average Temperature: %.2f C\n", averageValue);
 }
 
+// Highest and Lowest temperature Calculate of array Values, Here this function
+void Max_Min_Temperature(float regularTemperature[], int period)
+{
+
+    float max_temperature = regularTemperature[0];
+    float min_temperature = regularTemperature[0];
+
+    int max_day = 1;
+    int min_day = 1;
+
+}
