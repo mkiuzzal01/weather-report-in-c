@@ -53,4 +53,15 @@ void Max_Min_Temperature(float regularTemperature[], int period)
     int max_day = 1;
     int min_day = 1;
 
+    // Find The Largest value use loop
+    for (int day = 1; day < period; ++day)
+    {
+
+        if (max_temperature < regularTemperature[day])
+        {
+            max_temperature = regularTemperature[day];
+            max_day = day + 1;
+        }
+    }
+
 }
