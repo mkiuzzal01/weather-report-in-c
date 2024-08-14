@@ -64,4 +64,15 @@ void Max_Min_Temperature(float regularTemperature[], int period)
         }
     }
 
+    // Find The Smallest value use loop
+    for (int day = 1; day < period; ++day)
+    {
+
+        if (min_temperature > regularTemperature[day])
+        {
+            min_temperature = regularTemperature[day];
+            min_day = day + 1;
+        }
+    }
+
 }
