@@ -26,6 +26,7 @@ int main()
 
     // Call There are Function
     averageTemperature(period, regularTemperature);
+    Max_Min_Temperature(regularTemperature, period);
     return 0;
 }
 
@@ -75,4 +76,7 @@ void Max_Min_Temperature(float regularTemperature[], int period)
         }
     }
 
+    printf("Highest Temperature: %.2f C (Day %d)\n", max_temperature, max_day);
+    printf("Lowest Temperature: %.2f C (Day %d)\n", min_temperature, min_day);
 }
+
