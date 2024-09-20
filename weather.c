@@ -80,3 +80,10 @@ void Max_Min_Temperature(float regularTemperature[], int period)
     printf("Lowest Temperature: %.2f C (Day %d)\n", min_temperature, min_day);
 }
 
+
+// View All Regular Day Temperature and Convert Celsius to Fahrenheit
+void DisplayTemperatureFromArray(int period, float regularTemperature[])
+{
+    printf("\nDay\tTemperature (C)\tTemperature (F)\n");
+
+}
