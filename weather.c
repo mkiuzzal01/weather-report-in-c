@@ -27,6 +27,7 @@ int main()
     // Call There are Function
     averageTemperature(period, regularTemperature);
     Max_Min_Temperature(regularTemperature, period);
+    DisplayTemperatureFromArray(period, regularTemperature);
     return 0;
 }
 
@@ -86,4 +87,10 @@ void DisplayTemperatureFromArray(int period, float regularTemperature[])
 {
     printf("\nDay\tTemperature (C)\tTemperature (F)\n");
 
+    for (int day = 0; day < period; ++day)
+    {
+        printf("%d\t%.2f\t\t\t%.2f\n", day + 1, regularTemperature[day], (regularTemperature[day] * 9 / 5) + 32);
+    }
 }
+
+
