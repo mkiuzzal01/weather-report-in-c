@@ -31,6 +31,7 @@ int main()
     return 0;
 }
 
+// Average temperature from array , Here this function
 void averageTemperature(int period, float regularTemperature[])
 {
 
