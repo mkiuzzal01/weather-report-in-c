@@ -13,3 +13,12 @@ A console C application that analyzes daily temperature readings over a user-spe
 gcc weather.c -o weather
 ./weather
 ```
+
+## Sample Output
+```text
+Enter Your Period Like:(a month, two months, 3 months): 5
+The Temperature readings of 5 Days View Here:
+Average Temperature: 26.52 C
+Highest Temperature: 28.30 C (Day 1)
+Lowest Temperature: 24.10 C (Day 5)
+```
