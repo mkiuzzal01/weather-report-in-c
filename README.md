@@ -27,3 +27,6 @@ Lowest Temperature: 24.10 C (Day 5)
 - `weather.c` — Core C source file
 - `C___progrmming__final__Assignment__.txt` — Assignment notes and step outline
 - `.vscode/tasks.json` & `.vscode/settings.json` — Editor C build configuration
+
+## Notes
+Compiled executables (`*.exe`, `*.o`, `*.out`) are ignored via `.gitignore` so only source files are tracked.
